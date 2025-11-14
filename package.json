@@ -2,13 +2,18 @@
   "name": "aivariablenaming",
   "displayName": "AIVariableNaming",
   "description": "通过ai自动给程序变量命名",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "engines": {
     "vscode": "^1.106.0"
   },
   "categories": [
     "Other"
   ],
+  "publisher": "canonnk",
+  "repository":{
+    "type": "git",
+    "url": "https://github.com/canonnk/ai_variable_naming.git"
+  },
   "activationEvents": [],
   "main": "./dist/extension.js",
   "contributes": {
