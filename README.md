@@ -7,9 +7,9 @@
 - 自动生成函数代码，节省开发时间。
 
 - ctrl+alt+n 快捷键自动为选中代码命名变量  
-![快捷键自动为选中代码命名变量](images\ctrlaltn.png)
+![快捷键自动为选中代码命名变量](images/ctrlaltn.png)
 - ctrl+alt+m 快捷键自动为选中代码生成函数  
-![快捷键自动为选中代码生成函数](images\ctrlaltm.png)
+![快捷键自动为选中代码生成函数](images/ctrlaltm.png)
 
 ## Requirements
 
